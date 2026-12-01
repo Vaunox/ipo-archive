@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-11-30T12:45:29.907490+00:00",
+  "refreshed_at": "2026-12-01T12:45:30.223858+00:00",
   "ipos": {
     "ACEVECTOR": {
       "registrar": {
@@ -181,6 +181,20 @@
       "isin": "INE147X01013",
       "industry": "Construction - Real Estate"
     },
+    "ENCUBE": {
+      "registrar": {
+        "name": "MUFG Intime India Private Limited ",
+        "website": "https://in.mpms.mufg.com/",
+        "email": "encubeethicals.ipo@in.mpms.mufg.com",
+        "contact_number": " +91 810 811 4949",
+        "contact_name": "Shanti Gopalkrishnan",
+        "short": "MUFG"
+      },
+      "rhp_url": "https://www.encubeethicals.com/assets/ipo/Encube%20Ethicals%20Limited%20-%20RHP.pdf",
+      "lot_size": 22,
+      "isin": "INE302V01026",
+      "industry": "Pharmaceuticals & Drugs"
+    },
     "ESDS": {
       "registrar": {
         "name": "MUFG Intime India Private Limited ",
@@ -276,20 +290,6 @@
       "lot_size": 178,
       "isin": "INE012G01022",
       "industry": "Automobile Two & Three Wheelers"
-    },
-    "HTEL": {
-      "registrar": {
-        "name": "Bigshare Services Private Limited",
-        "website": "https://bigshareonline.com/",
-        "email": "ipo@bigshareonline.com",
-        "contact_number": "+91 22 6263 8200",
-        "contact_name": "Babu Raphael",
-        "short": "BIGSHARE"
-      },
-      "rhp_url": "https://www.hy-techengineers.com/pdf/Project%20Darwin_RHP_170826_website.pdf",
-      "lot_size": 283,
-      "isin": "INE0LEG01024",
-      "industry": "Engineering"
     },
     "JPL": {
       "registrar": {
@@ -651,20 +651,6 @@
       "isin": "INE029N01014",
       "industry": "Finance - Housing"
     },
-    "SKYWAYS": {
-      "registrar": {
-        "name": "Bigshare Services Private Limited",
-        "website": "https://www.bigshareonline.com/",
-        "email": "ipo@bigshareonline.com",
-        "contact_number": "+91 22-62638200",
-        "contact_name": "Mr. Vinayak Morbale",
-        "short": "BIGSHARE"
-      },
-      "rhp_url": "https://r2.skyways-air.in/RHP-Skyways.pdf",
-      "lot_size": 100,
-      "isin": "INE0PX301025",
-      "industry": "Logistics"
-    },
     "SMT": {
       "registrar": {
         "name": "MUFG Intime India Private Limited",
@@ -735,6 +721,19 @@
       "isin": "INE0FRO01022",
       "industry": "Industrial Gases & Fuels"
     },
+    "SWARA": {
+      "registrar": {
+        "name": "MUFG Intime India Private Limited",
+        "website": "https://in.mpms.mufg.com/",
+        "email": "swarababy.ipo@in.mpms.mufg.com",
+        "contact_number": " +91 810 811 4949",
+        "contact_name": "Shanti Gopalkrishnan ",
+        "short": "MUFG"
+      },
+      "rhp_url": "https://www.swarababy.com/wp-content/uploads/2026/11/Project-Dream-Red-Herring-Prospectus-Filing-Version.pdf",
+      "lot_size": 135,
+      "isin": "INE1CDT01026"
+    },
     "SWASTIKAIN": {
       "registrar": {
         "name": "MUFG INTIME INDIA PRIVATE LIMITED",
@@ -748,20 +747,6 @@
       "lot_size": 81,
       "isin": "INE1QJA01015",
       "industry": "Engineering - Construction"
-    },
-    "SYMBIOTEC": {
-      "registrar": {
-        "name": "MUFG Intime India Private Limited",
-        "website": "https://in.mpms.mufg.com/",
-        "email": "symbiotecpharmalab.ipo@in.mpms.mufg.com",
-        "contact_number": "+91 810 811 4949",
-        "contact_name": "Shanti Gopalkrishnan",
-        "short": "MUFG"
-      },
-      "rhp_url": "https://assets.upstox.com/ipo/documents/rhp/symbiotec-rhp.pdf",
-      "lot_size": 15,
-      "isin": "INE899I01028",
-      "industry": "Pharmaceuticals & Drugs"
     },
     "TONBO": {
       "registrar": {
