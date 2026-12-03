@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-02T12:45:29.227388+00:00",
+  "refreshed_at": "2026-12-03T12:45:30.712818+00:00",
   "ipos": {
     "ACEVECTOR": {
       "registrar": {
@@ -277,6 +277,20 @@
       "isin": "INE012G01022",
       "industry": "Automobile Two & Three Wheelers"
     },
+    "INTEGRIS": {
+      "registrar": {
+        "name": "KFin Technologies Limited ",
+        "website": "https://www.kfintech.com/",
+        "email": "integris.ipo@kfintech.com",
+        "contact_number": "+91 406716 2222/ 18003094001",
+        "contact_name": "M. Murali Krishna ",
+        "short": "K FINTECH"
+      },
+      "rhp_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/integris-medtech-limited-rhp_98912.html",
+      "lot_size": 31,
+      "isin": "INE05GT01023",
+      "industry": "Hospital & Healthcare Services"
+    },
     "JPL": {
       "registrar": {
         "name": "KFin Technologies Limited ",
@@ -345,20 +359,6 @@
       "rhp_url": "https://assets.upstox.com/ipo/documents/rhp/rhp (2).pdf",
       "lot_size": 102,
       "isin": "INE1FPN01026",
-      "industry": "Engineering - Construction"
-    },
-    "LUMINO": {
-      "registrar": {
-        "name": "Bigshare Services Private Limited ",
-        "website": "https://ipo.bigshareonline.com/",
-        "email": "ipo@bigshareonline.com",
-        "contact_number": " +91 22 6263 8200",
-        "contact_name": "Vinayak Morbale",
-        "short": "BIGSHARE"
-      },
-      "rhp_url": "https://www.sebi.gov.in/filings/public-issues/aug-2026/lumino-industries-limited-rhp_103845.html",
-      "lot_size": 182,
-      "isin": "INE185Q01025",
       "industry": "Engineering - Construction"
     },
     "MAHACOAL": {
@@ -734,6 +734,20 @@
       "isin": "INE1QJA01015",
       "industry": "Engineering - Construction"
     },
+    "TMCINDIA": {
+      "registrar": {
+        "name": "MUFG Intime India Private Limited ",
+        "website": "https://in.mpms.mufg.com/",
+        "email": "tmctransformers.ipo@in.mpms.mufg",
+        "contact_number": "+91 810 811 4949",
+        "contact_name": "Shanti Gopalkrishnan ",
+        "short": "MUFG"
+      },
+      "rhp_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/tmc-transformers-india-limited-rhp_103902.html",
+      "lot_size": 23,
+      "isin": "INE1EKW01013",
+      "industry": "Electric Equipment"
+    },
     "TONBO": {
       "registrar": {
         "name": "KFin Technologies Limited",
@@ -746,6 +760,20 @@
       "rhp_url": "https://live.jmfl.com/od/UploadedFiles/CA86AB52-0D43-437A-8D1C-6E475C6CEF01.pdf",
       "lot_size": 21,
       "isin": "INE0LDG01026"
+    },
+    "TRAVELPLUS": {
+      "registrar": {
+        "name": "MUFG Intime India Private Limited ",
+        "website": "https://in.mpms.mufg.com/",
+        "email": "travelstacktech.ipo@in.mpms.mufg.com",
+        "contact_number": "+91 810 811 4949",
+        "contact_name": "Shanti Gopalkrishnan",
+        "short": "MUFG"
+      },
+      "rhp_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/travelstack-tech-limited-rhp_103325.html",
+      "lot_size": 85,
+      "isin": "INE077301021",
+      "industry": "Travel Services"
     },
     "VARMORA": {
       "registrar": {
