@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-06T12:45:29.513085+00:00",
+  "refreshed_at": "2026-12-07T12:45:30.136133+00:00",
   "ipos": {
     "ACEVECTOR": {
       "registrar": {
@@ -403,6 +403,34 @@
       "isin": "INE1DHT01017",
       "industry": "Rubber Products"
     },
+    "MEHTAHITEC": {
+      "registrar": {
+        "name": "KFIN TECHNOLOGIES LIMITED ",
+        "website": "https://www.kfintech.com/",
+        "email": "mehta.ipo@kfintech.com",
+        "contact_number": "+91 40 67162222",
+        "contact_name": "M. Murali Krishna",
+        "short": "K Fintech"
+      },
+      "rhp_url": "https://mehtaindia.com/wp-content/uploads/2026/11/RHP-and-Abridged-Prospectus.pdf",
+      "lot_size": 60,
+      "isin": "INE1FZX01016",
+      "industry": "Engineering - Industrial Equipments"
+    },
+    "MILEGEARS": {
+      "registrar": {
+        "name": "KFin Technologies Limited ",
+        "website": "https://www.kfintech.com/",
+        "email": "milestone.ipo@kfintech.com",
+        "contact_number": " +91 40 6716 2222 / 1800 3094001",
+        "contact_name": "Williams R",
+        "short": "K FINTECH"
+      },
+      "rhp_url": "https://milestonegroup.co.in/wp-content/uploads/2026/12/Aradhna-RHP-Filing-Version-Signed.pdf",
+      "lot_size": 67,
+      "isin": "INE1V5E01021",
+      "industry": "IT - Software"
+    },
     "MKSONS": {
       "registrar": {
         "name": "Bigshare Services Private Limited",
@@ -528,19 +556,6 @@
       "lot_size": 21,
       "isin": "INE661T01029",
       "industry": "Hospital & Healthcare Services"
-    },
-    "PERNIASPOP": {
-      "registrar": {
-        "name": "Kfin Technologies Limited ",
-        "website": "https://www.kfintech.com/",
-        "email": "purplestyle.ipo@kfintech.com",
-        "contact_number": "+91 40 6716 2222",
-        "contact_name": "M Murali Krishna ",
-        "short": "K FINTECH"
-      },
-      "rhp_url": "https://img.perniaspopupshop.com/store-locator-v2/uploads/Red_Herring_Prospectus_RHP_a99142e0fd.pdf",
-      "lot_size": 26,
-      "isin": "INE0I1B01016"
     },
     "PRANAV": {
       "registrar": {
