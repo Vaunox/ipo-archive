@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-07T12:45:30.136133+00:00",
+  "refreshed_at": "2026-12-08T12:45:30.401905+00:00",
   "ipos": {
     "ACEVECTOR": {
       "registrar": {
@@ -125,20 +125,6 @@
       "lot_size": 55,
       "isin": "INE101P01016",
       "industry": "Agriculture"
-    },
-    "DEEPA": {
-      "registrar": {
-        "name": "Bigshare Services Private Limited",
-        "website": "https://www.bigshareonline.com/",
-        "email": "ipo@bigshareonline.com",
-        "contact_number": "+91 22 6263 8200",
-        "contact_name": "Babu Raphael C",
-        "short": "BIGSHARE"
-      },
-      "rhp_url": "https://reports.emkayglobal.com/downloads/Deepa%20Jewellers%20Limited%20-%20Red%20Herring%20Prospectus.pdf",
-      "lot_size": 84,
-      "isin": "INE1M2N01020",
-      "industry": "Diamond & Jewellery"
     },
     "EDELALTS": {
       "registrar": {
@@ -277,6 +263,20 @@
       "isin": "INE012G01022",
       "industry": "Automobile Two & Three Wheelers"
     },
+    "INCRDFIN": {
+      "registrar": {
+        "name": "MUFG Intime India Private Limited",
+        "website": "https://in.mpms.mufg.com/",
+        "email": "incredholdings.ipo@in.mpms.mufg.com",
+        "contact_number": "+91 810 811 4949",
+        "contact_name": "Shanti Gopalkrishnan",
+        "short": "MUFG"
+      },
+      "rhp_url": "https://www.incredholdings.com/doc/Investor%20Relation/Others/InCred%20Holdings%20Limited%20-%20Red%20Herring%20Prospectus.pdf",
+      "lot_size": 115,
+      "isin": "INE732W01014",
+      "industry": "Finance - NBFC"
+    },
     "INTEGRIS": {
       "registrar": {
         "name": "KFin Technologies Limited ",
@@ -346,6 +346,20 @@
       "lot_size": 59,
       "isin": "INE590T01012",
       "industry": "Power Generation/Distribution"
+    },
+    "LALBABA": {
+      "registrar": {
+        "name": "MUFG Intime India Private Limited",
+        "website": "https://in.mpms.mufg.com/",
+        "email": "lalbabaengineering.ipo@in.mpms.mufg.com",
+        "contact_number": " +91 8108114949",
+        "contact_name": "Shanti Gopalkrishnan",
+        "short": "MUFG"
+      },
+      "rhp_url": "https://lalbabagroup.com/?rhp_doc=tmruqwy9idu2opi4qrsilmtw&rhp_t=a5717b0a42e191cd67d604881624cf9a7bc4f703",
+      "lot_size": 35,
+      "isin": "INE1EEP01028",
+      "industry": "Engineering - Industrial Equipments"
     },
     "LCCPROJECT": {
       "registrar": {
@@ -444,20 +458,6 @@
       "lot_size": 91,
       "isin": "INE2IXO01012",
       "industry": "Diamond & Jewellery"
-    },
-    "MOMSBELIEF": {
-      "registrar": {
-        "name": "KFIN TECHNOLOGIES LIMITED",
-        "website": "https://www.kfintech.com/",
-        "email": "robl.ipo@kfintech.com",
-        "contact_number": "+91 40 6716 2222",
-        "contact_name": "M. Murali Krishna",
-        "short": "K FINTECH"
-      },
-      "rhp_url": "https://www.sebi.gov.in/filings/public-issues/aug-2026/rays-of-belief-limited-rhp_103782.html",
-      "lot_size": 62,
-      "isin": "INE1FCO01014",
-      "industry": "Hospital & Healthcare Services"
     },
     "MONEYVIEW": {
       "registrar": {
@@ -804,6 +804,20 @@
       "lot_size": 107,
       "isin": "INE1JTV01015",
       "industry": "Construction - Real Estate"
+    },
+    "VERITASFIN": {
+      "registrar": {
+        "name": "KFin Technologies Limited",
+        "website": "https://www.kfintech.com/",
+        "email": "veritas.ipo@kfintech.com",
+        "contact_number": "+91 40 6716 2222/ 18003094001",
+        "contact_name": "Williams R",
+        "short": "K Fintech"
+      },
+      "rhp_url": "https://www.veritasfin.in/rhp/Project%20Phoenix%20-%20RHP%20(Filing%20version)%20(revised%20signed)%20December%203,%202026.pdf",
+      "lot_size": 42,
+      "isin": "INE448U01011",
+      "industry": "Finance - NBFC"
     },
     "VNL": {
       "registrar": {
