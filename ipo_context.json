@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-09T12:45:30.821603+00:00",
+  "refreshed_at": "2026-12-10T12:45:32.536400+00:00",
   "ipos": {
     "ACEVECTOR": {
       "registrar": {
@@ -70,6 +70,20 @@
       "lot_size": 40,
       "isin": "INE0TWE01016",
       "industry": "IT - Hardware"
+    },
+    "ATOMBERG": {
+      "registrar": {
+        "name": "MUFG Intime India Private Limited  ",
+        "website": "https://in.mpms.mufg.com/",
+        "email": "atomberg.ipo@in.mpms.mufg.com",
+        "contact_number": "+91 810 811 4949",
+        "contact_name": "Shanti Gopalkrishnan ",
+        "short": "MUFG"
+      },
+      "rhp_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/atomberg-technologies-limited-rhp_91873.html",
+      "lot_size": 118,
+      "isin": "INE0PF101013",
+      "industry": "Consumer Durables - Domestic Appliances"
     },
     "BCSSL": {
       "registrar": {
@@ -166,6 +180,20 @@
       "lot_size": 22,
       "isin": "INE302V01026",
       "industry": "Pharmaceuticals & Drugs"
+    },
+    "FIBE": {
+      "registrar": {
+        "name": "MUFG Intime India Private Limited",
+        "website": "https://in.mpms.mufg.com/",
+        "email": "fibe.ipo@in.mpms.mufg.com",
+        "contact_number": "+91 810 811 4949",
+        "contact_name": "Shanti Gopalkrishnan",
+        "short": "MUFG"
+      },
+      "rhp_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/social-worth-technologies-limited-rhp_106126.html",
+      "lot_size": 83,
+      "isin": "INE563X01029",
+      "industry": "Finance - NBFC"
     },
     "FOODLINK": {
       "registrar": {
