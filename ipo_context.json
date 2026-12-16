@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-15T12:45:44.257371+00:00",
+  "refreshed_at": "2026-12-16T12:45:34.014612+00:00",
   "ipos": {
     "ACEVECTOR": {
       "registrar": {
@@ -54,7 +54,8 @@
       },
       "rhp_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/appl-containers-limited-rhp_106220.html",
       "lot_size": 18,
-      "isin": "INE1HT701013"
+      "isin": "INE1HT701013",
+      "industry": "Industrial Manufacturing"
     },
     "ARCIL": {
       "registrar": {
@@ -138,6 +139,20 @@
       "rhp_url": "https://www.bonfiglioli.com/india/IPO/RHP/Peacock%20-%20RHP%20%28Filing%20version%29%20-%20Signed.pdf",
       "lot_size": 25,
       "isin": "INE28SO01013"
+    },
+    "CARLINDIA": {
+      "registrar": {
+        "name": "MUFG Intime India Private Limited ",
+        "website": "https://in.mpms.mufg.com/",
+        "email": "carlsberg.ipo@in.mpms.mufg.com",
+        "contact_number": "+91 810 811 4949",
+        "contact_name": "Shanti Gopalkrishnan",
+        "short": "MUFG"
+      },
+      "rhp_url": "https://investmentbank.kotak.com//kib-cms/sites/default/files/offer-documets/Carlsberg%20India%20Limited%20-%20RHP.pdf",
+      "lot_size": 35,
+      "isin": "INE2PJK01022",
+      "industry": "FMCG"
     },
     "CRYSTALCP": {
       "registrar": {
@@ -249,20 +264,6 @@
       "isin": "INE0D4501011",
       "industry": "Steel & Iron Products"
     },
-    "GLASSWALL": {
-      "registrar": {
-        "name": "MUFG Intime India Private Limited",
-        "website": "https://in.mpms.mufg.com/",
-        "email": "glasswallsystems.ipo@in.mpms.mufg.com",
-        "contact_number": "+91 810 811 4949",
-        "contact_name": "Shanti Gopalkrishnan",
-        "short": "MUFG"
-      },
-      "rhp_url": "https://www.iiflcapital.com/institutional-equities/Upload/InvestmentBanking/Prospects/Glass_Walls_Systems_(India)_Limited_RHP.pdf",
-      "lot_size": 82,
-      "isin": "INE644Q01039",
-      "industry": "Engineering - Construction"
-    },
     "GUJVICTORY": {
       "registrar": {
         "name": "KFin Technologies Limited",
@@ -303,6 +304,20 @@
       "lot_size": 178,
       "isin": "INE012G01022",
       "industry": "Automobile Two & Three Wheelers"
+    },
+    "HOTELPOLO": {
+      "registrar": {
+        "name": "MUFG Intime India Private Limited",
+        "website": "https://in.mpms.mufg.com/",
+        "email": "hotelpolo.ipo@in.mpms.mufg.com",
+        "contact_number": "+91 81081 14949",
+        "contact_name": "Shanti Gopalkrishnan ",
+        "short": "MUFG"
+      },
+      "rhp_url": "https://cdn1.simplotel.com/generic_uploads/production/BXjNO7Xz/hotel_polo_towers_limited_red_herring_prospectus.pdf",
+      "lot_size": 55,
+      "isin": "INE2HMM01011",
+      "industry": "Hotel"
     },
     "INCRDFIN": {
       "registrar": {
@@ -359,20 +374,6 @@
       "lot_size": 161,
       "isin": "INE1DLO01028",
       "industry": "Steel & Iron Products"
-    },
-    "KANOHAR": {
-      "registrar": {
-        "name": "MUFG Intime India Private Limited ",
-        "website": "https://in.mpms.mufg.com/",
-        "email": "kanoharelectricals.ipo@in.mpms",
-        "contact_number": "+91 810 811 4949",
-        "contact_name": "Shanti Gopalkrishnan",
-        "short": "MUFG"
-      },
-      "rhp_url": "https://www.iiflcapital.com/institutional-equities/upload/investmentbanking/prospects/kanohar_electricals_limited_-_rhp.pdf",
-      "lot_size": 23,
-      "isin": "INE877D01025",
-      "industry": "Electric Equipment"
     },
     "KARAMTARA": {
       "registrar": {
@@ -597,20 +598,6 @@
       "lot_size": 21,
       "isin": "INE661T01029",
       "industry": "Hospital & Healthcare Services"
-    },
-    "PRASOLCHEM": {
-      "registrar": {
-        "name": "KFin Technologies Limited ",
-        "website": "https://www.kfintech.com/",
-        "email": "prasol.ipo@kfintech.com",
-        "contact_number": "+91 40 6716 2222/ 1800 309 4001",
-        "contact_name": "M Murali Krishna",
-        "short": "K FINTECH"
-      },
-      "rhp_url": "https://www.damcapital.in/files/pdf/639239827470702392_Prasol_Chemicals_Limited_-_RHP.pdf",
-      "lot_size": 22,
-      "isin": "INE455U01024",
-      "industry": "Chemicals"
     },
     "PRISMOYO": {
       "registrar": {
@@ -844,6 +831,20 @@
       "lot_size": 85,
       "isin": "INE077301021",
       "industry": "Travel Services"
+    },
+    "UJINPHARMA": {
+      "registrar": {
+        "name": "KFin Technologies Limited",
+        "website": "https://www.kfintech.com/",
+        "email": "ujinpharma.ipo@kfintech.com",
+        "contact_number": "+91 40 6716 2222 / 1800 309 4001",
+        "contact_name": "William R",
+        "short": "K Fintech"
+      },
+      "rhp_url": "https://www.smccapitals.com/uploads/compliancedocuments/7c299ef241434c41-uijnpharmarhp.pdf",
+      "lot_size": 90,
+      "isin": "INE2J9C01014",
+      "industry": "Chemicals"
     },
     "VARMORA": {
       "registrar": {
