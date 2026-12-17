@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-16T12:45:34.014612+00:00",
+  "refreshed_at": "2026-12-17T12:45:31.017523+00:00",
   "ipos": {
     "ACEVECTOR": {
       "registrar": {
@@ -29,6 +29,20 @@
       "isin": "INE505M01015",
       "industry": "Auto Ancillary"
     },
+    "ANJALILAB": {
+      "registrar": {
+        "name": "MUFG Intime India Private Limited",
+        "website": "https://in.mpms.mufg.com/",
+        "email": "anjalilabtech.ipo@in.mpms.mufg.com",
+        "contact_number": "+91 810 811 4949 ",
+        "contact_name": "Shanti Gopalkrishnan",
+        "short": "MUFG"
+      },
+      "rhp_url": "https://assets.upstox.com/ipo/documents/rhp/anjali_labtech_limited_-_red_herring_prospectus.pdf",
+      "lot_size": 27,
+      "isin": "INE1L8901028",
+      "industry": "Diamond & Jewellery"
+    },
     "AONESTEELS": {
       "registrar": {
         "name": "Bigshare Services Private Limited",
@@ -56,20 +70,6 @@
       "lot_size": 18,
       "isin": "INE1HT701013",
       "industry": "Industrial Manufacturing"
-    },
-    "ARCIL": {
-      "registrar": {
-        "name": "MUFG Intime India Private Limited",
-        "website": "https://in.mpms.mufg.com/",
-        "email": "arcil@in.mpms.mufg.com",
-        "contact_number": "+91 810 811 4949",
-        "contact_name": "Shanti Gopalkrishnan",
-        "short": "MUFG"
-      },
-      "rhp_url": "https://www.arcil.co.in/sites/default/files/2026-09/Arcil-RHP-01-09-26.pdf",
-      "lot_size": 107,
-      "isin": "INE148G01016",
-      "industry": "Finance - NBFC"
     },
     "ARMEE": {
       "registrar": {
@@ -375,20 +375,6 @@
       "isin": "INE1DLO01028",
       "industry": "Steel & Iron Products"
     },
-    "KARAMTARA": {
-      "registrar": {
-        "name": "MUFG Intime India Private Limited",
-        "website": "https://in.mpms.mufg.com/",
-        "email": "karamtara.ipo@in.mpms.mufg.com",
-        "contact_number": "+91 810 811 4949",
-        "contact_name": "Shanti Gopalkrishnan",
-        "short": "MUFG"
-      },
-      "rhp_url": "https://www.icicisecurities.com/console/uploads/actual/KARAMTARA-ENGINEERING-LIMITED---RHP_1788452172_86.pdf",
-      "lot_size": 59,
-      "isin": "INE590T01012",
-      "industry": "Power Generation/Distribution"
-    },
     "LALBABA": {
       "registrar": {
         "name": "MUFG Intime India Private Limited",
@@ -402,20 +388,6 @@
       "lot_size": 35,
       "isin": "INE1EEP01028",
       "industry": "Engineering - Industrial Equipments"
-    },
-    "LCCPROJECT": {
-      "registrar": {
-        "name": "KFin Technologies Limited",
-        "website": "https://www.kfintech.com/",
-        "email": "lccpl.ipo@kfintech.com",
-        "contact_number": " +91 40 6716 2222/1800 309 4001",
-        "contact_name": "M. Murali Krishna",
-        "short": "Kfintech"
-      },
-      "rhp_url": "https://assets.upstox.com/ipo/documents/rhp/rhp (2).pdf",
-      "lot_size": 102,
-      "isin": "INE1FPN01026",
-      "industry": "Engineering - Construction"
     },
     "MAHACOAL": {
       "registrar": {
@@ -529,20 +501,6 @@
       "isin": "INE1WHW01011",
       "industry": "Engineering - Industrial Equipments"
     },
-    "MPIMANIPAL": {
-      "registrar": {
-        "name": "MUFG Intime India Private Limited",
-        "website": "https://in.mpms.mufg.com/",
-        "email": "manipalpayment.ipo@in.mpms.mufg.com",
-        "contact_number": "+91 81081 14949",
-        "contact_name": "Shanti Gopalkrishnan",
-        "short": "MUFG"
-      },
-      "rhp_url": "https://mpimanipal.com/wp-content/uploads/2026/09/Red-Herring-Prospectus_compressed.pdf",
-      "lot_size": 44,
-      "isin": "INE241U01028",
-      "industry": "Finance - Others"
-    },
     "NITYAS": {
       "registrar": {
         "name": "Bigshare Services Private Limited",
@@ -611,19 +569,6 @@
       "rhp_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oravel-stays-limited-rhp_106105.html",
       "lot_size": 1153,
       "isin": "INE561T01021"
-    },
-    "RENTOMOJO": {
-      "registrar": {
-        "name": "KFin Technologies Limited",
-        "website": "https://www.kfintech.com/",
-        "email": "rentomojo.ipo@kfintech.com",
-        "contact_number": "+91 40671 62222 / 1800 3094001",
-        "contact_name": "M. Murali Krishna",
-        "short": "K FINTECH"
-      },
-      "rhp_url": "https://www.axiscapital.co.in/contents/Rentomojo%20Limited%20-%20RHP-1788498517.pdf",
-      "lot_size": 37,
-      "isin": "INE08T701025"
     },
     "RUNWALENTR": {
       "registrar": {
@@ -735,20 +680,6 @@
       "lot_size": 35,
       "isin": "INE1EQW01028",
       "industry": "Retailing"
-    },
-    "STEAMHOUSE": {
-      "registrar": {
-        "name": "KFin Technologies Limited",
-        "website": "https://www.kfintech.com/",
-        "email": "steamhouse.ipo@kfintech.com",
-        "contact_number": "+91 40 671 62222",
-        "contact_name": "M. Murali Krishna",
-        "short": "KFintech"
-      },
-      "rhp_url": "https://steamhouse.in/wp-content/uploads/2026/09/Red-Herring-Prospectus.pdf",
-      "lot_size": 185,
-      "isin": "INE0FRO01022",
-      "industry": "Industrial Gases & Fuels"
     },
     "SVATANTRA": {
       "registrar": {
