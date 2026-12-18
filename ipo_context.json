@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-17T12:45:31.017523+00:00",
+  "refreshed_at": "2026-12-18T12:45:30.315290+00:00",
   "ipos": {
     "ACEVECTOR": {
       "registrar": {
@@ -790,20 +790,6 @@
       "lot_size": 101,
       "isin": "INE0M5301040",
       "industry": "Ceramics/Marble/Granite/Sanitaryware"
-    },
-    "VEEGALAND": {
-      "registrar": {
-        "name": "MUFG Intime India Private Limited ",
-        "website": "https://in.mpms.mufg.com/",
-        "email": "veegalanddevelopers.ipo@in.mpms.mufg.com",
-        "contact_number": " +91 810 811 4949",
-        "contact_name": "Shanti Gopalkrishnan",
-        "short": "MUFG"
-      },
-      "rhp_url": "https://www.sebi.gov.in/filings/public-issues/aug-2026/veegaland-developers-ltd-rhp_104160.html",
-      "lot_size": 107,
-      "isin": "INE1JTV01015",
-      "industry": "Construction - Real Estate"
     },
     "VERITASFIN": {
       "registrar": {
