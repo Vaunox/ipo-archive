@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-20T12:45:29.517650+00:00",
+  "refreshed_at": "2026-12-21T12:45:29.700334+00:00",
   "ipos": {
     "ACEVECTOR": {
       "registrar": {
@@ -375,6 +375,20 @@
       "isin": "INE1DLO01028",
       "industry": "Steel & Iron Products"
     },
+    "KBUILD": {
+      "registrar": {
+        "name": "MUFG Intime India Private Limited ",
+        "website": "https://in.mpms.mufg.com/",
+        "email": "krishnabuildspace@in.mpms.mufg.com",
+        "contact_number": "+91 81081 14949",
+        "contact_name": "Shanti Gopalkrishnan",
+        "short": "MUFG"
+      },
+      "rhp_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/krishna-buildspace-limited-rhp_106295.html",
+      "lot_size": 110,
+      "isin": "INE1L6W01015",
+      "industry": "Engineering - Construction"
+    },
     "LALBABA": {
       "registrar": {
         "name": "MUFG Intime India Private Limited",
@@ -402,20 +416,6 @@
       "lot_size": 110,
       "isin": "INE03K401026",
       "industry": "Mining & Minerals"
-    },
-    "MANIKA": {
-      "registrar": {
-        "name": "MUFG Intime India Private Limited",
-        "website": "https://in.mpms.mufg.com/",
-        "email": "manikaplastech.ipo@in.mpms.mufg.com",
-        "contact_number": "+91 810 811 4949",
-        "contact_name": "Shanti Gopalkrishnan ",
-        "short": "MUFG"
-      },
-      "rhp_url": "https://manikaplastech.com/wp-content/uploads/2026/09/RHP.pdf",
-      "lot_size": 348,
-      "isin": "INE0KWF01020",
-      "industry": "Plastic Products"
     },
     "MATANGI": {
       "registrar": {
@@ -584,6 +584,20 @@
       "isin": "INE804W01029",
       "industry": "Construction - Real Estate"
     },
+    "SDE": {
+      "registrar": {
+        "name": "MUFG Intime India Private Limited",
+        "website": "https://in.mpms.mufg.com/",
+        "email": "sagardefence.ipo@in.mpms.mufg.com",
+        "contact_number": "+91 810 811 4949",
+        "contact_name": "Shanti Gopalkrishnan",
+        "short": "MUFG"
+      },
+      "rhp_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/sagar-defence-engineering-limite-rhp_106311.html",
+      "lot_size": 153,
+      "isin": "INE0H1W01021",
+      "industry": "Defence"
+    },
     "SFCTECH": {
       "registrar": {
         "name": "MUFG Intime India Private Limited",
@@ -680,6 +694,20 @@
       "lot_size": 35,
       "isin": "INE1EQW01028",
       "industry": "Retailing"
+    },
+    "SUPREET": {
+      "registrar": {
+        "name": "MUFG Intime India Private Limited",
+        "website": "https://in.mpms.mufg.com/",
+        "email": "supreetchemicals.ipo@in.mpms.mufg.com",
+        "contact_number": "+918108114949",
+        "contact_name": "ShantiGopalkrishnan",
+        "short": "MUFG"
+      },
+      "rhp_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/supreet-chemicals-limited-rhp_106294.html",
+      "lot_size": 105,
+      "isin": "INE0LDS01021",
+      "industry": "Chemicals"
     },
     "SVATANTRA": {
       "registrar": {
