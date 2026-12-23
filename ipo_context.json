@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-22T12:45:31.604939+00:00",
+  "refreshed_at": "2026-12-23T12:45:30.328707+00:00",
   "ipos": {
     "ACEVECTOR": {
       "registrar": {
@@ -291,20 +291,6 @@
       "lot_size": 55,
       "isin": "INE18AK01028"
     },
-    "HEROMOTORS": {
-      "registrar": {
-        "name": "KFin Technologies Limited ",
-        "website": "https://www.kfintech.com/",
-        "email": "heromotors.ipo@kfintech.com",
-        "contact_number": "+91 40 6716 2222/18003094001",
-        "contact_name": "M. Murali Krishna ",
-        "short": "K FINTECH"
-      },
-      "rhp_url": "https://www.heromotors.com/uploads/prospectus/hero-motors-limited-rhp.pdf",
-      "lot_size": 178,
-      "isin": "INE012G01022",
-      "industry": "Automobile Two & Three Wheelers"
-    },
     "HOTELPOLO": {
       "registrar": {
         "name": "MUFG Intime India Private Limited",
@@ -360,20 +346,6 @@
       "lot_size": 12,
       "isin": "INE0BJO01010",
       "industry": "Telecommunication - Service Provider"
-    },
-    "JSIPL": {
-      "registrar": {
-        "name": "Bigshare Services Private Limited",
-        "website": "https://www.bigshareonline.com/",
-        "email": "ipo@bigshareonline.com",
-        "contact_number": "022 - 6263 8200",
-        "contact_name": "Babu Rapheal ",
-        "short": "BIGSHARE"
-      },
-      "rhp_url": "https://www.sarthi.in/wp-content/uploads/2026/09/Jindal-Supreme_RHP.pdf",
-      "lot_size": 161,
-      "isin": "INE1DLO01028",
-      "industry": "Steel & Iron Products"
     },
     "KBUILD": {
       "registrar": {
@@ -681,20 +653,6 @@
       "isin": "INE307K01028",
       "industry": "IT - Software"
     },
-    "SSRETAIL": {
-      "registrar": {
-        "name": "KFin Technologies Limited",
-        "website": "https://www.kfintech.com/",
-        "email": "ssretail.ipo@kfintech.com",
-        "contact_number": " +91 40 6716 2222/180 0309 4001",
-        "contact_name": "M. Murali Krishna ",
-        "short": "K FINTECH"
-      },
-      "rhp_url": "https://ssmobile.com/aboutus/investor/assets/RHP/SS%20Retail%20Limited%20-%20RHP%20-%2008092026.pdf",
-      "lot_size": 35,
-      "isin": "INE1EQW01028",
-      "industry": "Retailing"
-    },
     "SUPREET": {
       "registrar": {
         "name": "MUFG Intime India Private Limited",
@@ -776,6 +734,20 @@
       "rhp_url": "https://live.jmfl.com/od/UploadedFiles/CA86AB52-0D43-437A-8D1C-6E475C6CEF01.pdf",
       "lot_size": 21,
       "isin": "INE0LDG01026"
+    },
+    "TRANSLINE": {
+      "registrar": {
+        "name": "Bigshare Services Private Limited",
+        "website": "https://www.bigshareonline.com/",
+        "email": "transline.ipo@motilaloswal.com",
+        "contact_number": "+91 22 7193 4380",
+        "contact_name": "Ritu Sharma / Kunal Thakkar ",
+        "short": "BIGSHARE"
+      },
+      "rhp_url": "https://translineindia.com/documents/ipo-documents/rhp.pdf",
+      "lot_size": 56,
+      "isin": "INE0OR401022",
+      "industry": "IT - Software"
     },
     "TRAVELPLUS": {
       "registrar": {
