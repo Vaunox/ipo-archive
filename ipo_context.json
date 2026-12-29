@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-28T12:45:31.419780+00:00",
+  "refreshed_at": "2026-12-29T12:45:29.602598+00:00",
   "ipos": {
     "ACEVECTOR": {
       "registrar": {
@@ -776,20 +776,6 @@
       "lot_size": 90,
       "isin": "INE2J9C01014",
       "industry": "Chemicals"
-    },
-    "VARMORA": {
-      "registrar": {
-        "name": "KFin Technologies Limited",
-        "website": "https://www.kfintech.com/",
-        "email": "vgl.ipo@kfintech.com",
-        "contact_number": "+ 91 40 6716 2222",
-        "contact_name": "M. Murali Krishna ",
-        "short": "K Fintech"
-      },
-      "rhp_url": "https://live.jmfl.com/od/UploadedFiles/A49FD961-AE8C-4FE8-9A30-5041E1D8672C.pdf",
-      "lot_size": 101,
-      "isin": "INE0M5301040",
-      "industry": "Ceramics/Marble/Granite/Sanitaryware"
     },
     "VERITASFIN": {
       "registrar": {
