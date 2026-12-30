@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-29T12:45:29.602598+00:00",
+  "refreshed_at": "2026-12-30T12:45:54.612514+00:00",
   "ipos": {
     "ACEVECTOR": {
       "registrar": {
@@ -14,20 +14,6 @@
       "lot_size": 468,
       "isin": "INE580P01029",
       "industry": "e-Commerce"
-    },
-    "ADROITIND": {
-      "registrar": {
-        "name": "Bigshare Services Private Limited",
-        "website": "https://www.bigshareonline.com/",
-        "email": "ipo@bigshareonline.com",
-        "contact_number": " +91 22 6263 8200",
-        "contact_name": "Babu Rapheal C ",
-        "short": "BIGSHARE"
-      },
-      "rhp_url": "https://adroitindustries.com/Assets/pdf/Red_Herring_Prospectus.pdf",
-      "lot_size": 111,
-      "isin": "INE505M01015",
-      "industry": "Auto Ancillary"
     },
     "ANJALILAB": {
       "registrar": {
@@ -70,20 +56,6 @@
       "lot_size": 18,
       "isin": "INE1HT701013",
       "industry": "Industrial Manufacturing"
-    },
-    "ARMEE": {
-      "registrar": {
-        "name": "Cameo Corporate Services Limited",
-        "website": "https://cameoindia.com/",
-        "email": "priya@cameoindia.com",
-        "contact_number": "+ 91 44 4002 0700",
-        "contact_name": "K. Sreepriya",
-        "short": "CAMEO"
-      },
-      "rhp_url": "https://www.saffronadvisor.com/files/offer-documents/Red_Herring_Prospectus.pdf",
-      "lot_size": 40,
-      "isin": "INE0TWE01016",
-      "industry": "IT - Hardware"
     },
     "ATOMBERG": {
       "registrar": {
@@ -181,19 +153,6 @@
       "lot_size": 9,
       "isin": "INE528L01027",
       "industry": "Finance - Asset Management"
-    },
-    "ELEVATE": {
-      "registrar": {
-        "name": "KFin Technologies Limited ",
-        "website": "https://www.kfintech.com/",
-        "email": "Elevatecampuses.ipo@kfintech.com",
-        "contact_number": "+91 40 6716 2222/ 1800 3094001",
-        "contact_name": "M. Murali Krishna",
-        "short": "K FINTECH"
-      },
-      "lot_size": 41,
-      "isin": "INE147X01013",
-      "industry": "Construction - Real Estate"
     },
     "ENCUBE": {
       "registrar": {
@@ -693,20 +652,6 @@
       "rhp_url": "https://www.swarababy.com/wp-content/uploads/2026/11/Project-Dream-Red-Herring-Prospectus-Filing-Version.pdf",
       "lot_size": 135,
       "isin": "INE1CDT01026"
-    },
-    "SWASTIKAIN": {
-      "registrar": {
-        "name": "MUFG INTIME INDIA PRIVATE LIMITED",
-        "website": "https://in.mpms.mufg.com/",
-        "email": "swastikainfra.ipo@in.mpms.mufg.com",
-        "contact_number": "+91 81081 14949",
-        "contact_name": "Shanti Gopalkrishnan ",
-        "short": "MUFG"
-      },
-      "rhp_url": "https://www.sebi.gov.in/filings/public-issues/sep-2026/swastika-infra-ltd-rhp_104573.html",
-      "lot_size": 81,
-      "isin": "INE1QJA01015",
-      "industry": "Engineering - Construction"
     },
     "TMCINDIA": {
       "registrar": {
