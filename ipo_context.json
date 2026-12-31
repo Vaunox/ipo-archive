@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-30T12:45:54.612514+00:00",
+  "refreshed_at": "2026-12-31T12:45:23.219887+00:00",
   "ipos": {
     "ACEVECTOR": {
       "registrar": {
@@ -28,20 +28,6 @@
       "lot_size": 27,
       "isin": "INE1L8901028",
       "industry": "Diamond & Jewellery"
-    },
-    "AONESTEELS": {
-      "registrar": {
-        "name": "Bigshare Services Private Limited",
-        "website": "https://www.bigshareonline.com/",
-        "email": "ipo@bigshareonline.com",
-        "contact_number": "+91 22 6263 8200",
-        "contact_name": "Vinayak Morbale",
-        "short": "BIGSHARE"
-      },
-      "rhp_url": "https://www.aonesteelgroup.com/wp-content/uploads/2026/09/RHP.pdf",
-      "lot_size": 37,
-      "isin": "INE0OTC01025",
-      "industry": "Steel & Iron Products"
     },
     "APPLCONTNR": {
       "registrar": {
@@ -403,20 +389,6 @@
       "lot_size": 91,
       "isin": "INE2IXO01012",
       "industry": "Diamond & Jewellery"
-    },
-    "MONEYVIEW": {
-      "registrar": {
-        "name": "MUFG Intime India Private Limited",
-        "website": "https://in.mpms.mufg.com/",
-        "email": "moneyview.ipo@in.mpms.mufg.com",
-        "contact_number": "+91 810 811 4949",
-        "contact_name": "Shanti Gopalkrishnan",
-        "short": "MUFG"
-      },
-      "rhp_url": "https://www.chittorgarh.net/reports/ipo_notes/moneyview-rhp.pdf",
-      "lot_size": 441,
-      "isin": "INE0PTN01011",
-      "industry": "Finance - Investment"
     },
     "MONOMARK": {
       "registrar": {
